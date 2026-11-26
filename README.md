@@ -83,7 +83,7 @@ Three formal emails simulate real client scenarios. Full text is in the [`emails
 
 ```
 ├── postman/        # Exported Postman collection (.json)
-├── emails/         # 3 formal client emails (Markdown)
+├── emails/         # 3 formal client emails (text)
 ├── screenshots/    # Trello board and Postman documentation screenshots
 └── README.md
 ```
