@@ -1,0 +1,28 @@
+To: technical-team@12.com
+Subject: API Testing Completed – Postman Documentation & Test Credentials
+Dear Technical Team,
+I hope you are doing well.
+I am pleased to inform you that the API testing process has been successfully completed.
+We have tested the available API endpoints, including GET, POST, PUT/PATCH, and DELETE requests. The major functionalities, authentication mechanisms, and response validations have been verified.
+Please find the Postman API Documentation and testing credentials below:
+1. Postman API Documentation
+Documentation Link
+The documentation includes:
+•	Available API endpoints.
+•	HTTP methods and request parameters.
+•	Required headers and authentication details.
+•	Request body examples.
+•	Expected response formats and status codes.
+2. Test Credentials
+•	Base URL: https://fakestoreapi.com/
+•	Test Username: string
+•	Test Password: string
+•	Bearer Token: bearer token
+3. Important Notes
+Please ensure that you use the correct authentication token and follow the request body structure provided in the documentation.
+If you encounter any issues while integrating the APIs, please let us know. We will be happy to assist you.
+Thank you for your cooperation. We look forward to your feedback.
+Best regards,
+Mahmudhul Hasan Rifat
+API Tester, ABC company ltd.
+Email: abc@23.com
